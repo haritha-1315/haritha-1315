@@ -1,15 +1,23 @@
 ![Haritha Sadhish Kumar • Computer Science at UTSA](orbit.svg)
 
-I’m **Haritha**, a computer science student in the **UTSA Honors College**. I wanted a way to study my astronomy readings alongside my lecture notes, so I built an interactive [**Astronomy Study Notebook**](https://astronomy-study-notebook.replit.app/).
+Hi, I’m **Haritha**. I study computer science at **UT San Antonio**, where I’m part of the **Honors College**.
 
-Now I’m working on **Pace Planner**. I wanted my Canvas deadlines in my weekly planner without typing them all over again. When I couldn’t get Canvas API access, I turned to my Canvas calendar feed. I can paste in the link to bring in deadlines and add everything else by hand.
+Back in high school, I led robotics and coding activities for 70 kids and parents at **Cody Library’s STEM Night**. I still love helping people try their hand at coding. These days, I’m a junior officer with **ACM at UTSA**, and I help build the website for **CodeQuantum 2027**, our beginner-friendly hackathon.
 
-I’ve also started **research on AI agents**. One question I keep coming back to is when software should stop and let me decide. My [**AI Inbox Assistant**](https://app.joinhandshake.com/ai-showcase/projects/3637009) is set up to flag emails that need a reply and draft a response. I get the last word.
+When I’m building something for myself, I tend to start with something that bugs me. *If my deadlines are already in Canvas, why am I typing them into a planner again?*
 
-Sometimes I just want to play a game with friends. I built and deployed a **browser-based bluffing game** for 2–8 players.
+That’s how **Pace Planner** started. When I couldn’t get access to the Canvas API, I tried using my calendar feed instead. I’m still working on the app, but the idea is simple. I paste in one link for my Canvas deadlines and add the rest of my week by hand.
 
-At **Cody Library**, I led robotics and coding activities for 70 kids and parents at STEM Night. These days, I’m a junior officer with **ACM at UTSA** and help build the hackathon website on the **CodeQuantum 2027** tech team.
+My astronomy class gave me a different problem. I wanted to check AI-generated study notes against the readings they came from. So I built [**Astronomy Study Notebook**](https://astronomy-study-notebook.replit.app/) to show both side by side before I save a note.
+
+That moment before I hit *save* is something I think about as I start **research on AI agents**. How much should I hand over to an AI, and where do I want the final say? In my [**AI Inbox Assistant**](https://app.joinhandshake.com/ai-showcase/projects/3637009), the assistant flags emails and drafts replies. I decide what gets sent.
+
+And when I’m done checking facts for the day, I like seeing who can get away with making them up. I built and deployed **Be So For Real**, a browser-based bluffing game for 2–8 players.
 
 ---
 
-`Python` `React` `TypeScript` `Supabase`  ·  **Python Developer** certification from CodeHS
+**Tools I use**  ·  `Python` `React` `TypeScript` `Supabase`
+
+**Certifications & coursework**  ·  Python Developer (CodeHS) · AI prompt engineering course certificate · Google Labs · CPR
+
+**Service**  ·  Gold President’s Volunteer Service Award (2025)
