@@ -16,7 +16,8 @@ And when I’m done checking facts for the day, I like seeing who can get away w
 
 ---
 
-**Tools I use**  ·  `Python` `React` `TypeScript` `Supabase`
+**Languages**  ·  `Python` `Java` `JavaScript` `TypeScript` `SQL`  
+**Web development**  ·  `React` `Tailwind CSS` `Vite` `Supabase`
 
 **Certifications & coursework**  ·  Python Developer (CodeHS) · AI prompt engineering course certificate · Google Labs · CPR
 
